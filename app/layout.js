@@ -7,6 +7,9 @@ export const metadata = {
   title: 'GlobeTrotter - Empowering Personalized Travel Planning',
   description: 'Plan, visualize, and share your multi-city travel itineraries with ease.',
   keywords: ['travel', 'itinerary', 'planning', 'budget', 'collaboration'],
+  icons: {
+    icon: '/globe.svg',
+  },
 };
 
 import Providers from '@/components/Providers';
